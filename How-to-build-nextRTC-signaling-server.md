@@ -9,14 +9,10 @@ Then enter to project directory and in in command line you have to write:
 
 after a while you'll see:
 
-`
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-`
+`[INFO] BUILD SUCCESS`
 
 Now jar with library is available in your local repository.
 
 
-Why it's required?
+Why is it required?
 It's still required because nextrtc-signaling-server is in SNAPSHOT version and wasn't deploy to central Maven repository. So If you want to use it in your project you have to provide this dependency in your local or organization maven repository.

@@ -1,7 +1,7 @@
 ## SETUP
 To build nextrtc signaling server you need:
 - Java 1.8
-- Maven 3.0.5
+- Maven 3.0.5 (minor version)
 
 Then enter to project directory and in in command line you have to write:
 

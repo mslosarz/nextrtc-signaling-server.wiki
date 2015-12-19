@@ -1,4 +1,4 @@
-# SETUP
+## SETUP
 To build nextrtc signaling server you need:
 - Java 1.8
 - Maven 3.0.5
@@ -13,5 +13,6 @@ after a while you'll see:
 
 Now jar with library is available in your local repository.
 
-Why is it required?
+## Why is it required?
+
 It's still required because nextrtc-signaling-server is in SNAPSHOT version and wasn't deploy to central Maven repository. So If you want to use it in your project you have to provide this dependency in your local or organization maven repository.

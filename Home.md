@@ -1,1 +1,0 @@
-In Wiki I'll provide all information what are required to setup and use nextRTC signaling server. Moreover I'll explain how examples work.
